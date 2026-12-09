@@ -123,10 +123,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 <img
                   src={
                     activeSlide === 0
-                      ? '/src/assets/images/real_product_smartphone_1796805507119.jpg'
+                      ? 'assets/images/real_product_smartphone_1796805507119.jpg'
                       : activeSlide === 1
-                      ? '/src/assets/images/real_product_laptop_1796805505450.jpg'
-                      : '/src/assets/images/real_product_monitor_1796805506440.jpg'
+                      ? 'assets/images/real_product_laptop_1796805505450.jpg'
+                      : 'assets/images/real_product_monitor_1796805506440.jpg'
                   }
                   alt={current.kicker}
                   referrerPolicy="no-referrer"
