@@ -26,14 +26,14 @@ export const FEATURED_CATEGORIES: FeaturedCategoryItem[] = [
 ];
 
 const CATEGORY_IMAGE_MAP: Partial<Record<CategoryId, string>> = {
-  geyser: '/src/assets/images/real_product_geyser_1796805504915.jpg',
-  'washing-machine': '/src/assets/images/real_product_washer_1796805503858.jpg',
-  laptop: '/src/assets/images/real_product_laptop_1796805505450.jpg',
-  ac: '/src/assets/images/real_product_ac_1796805505629.jpg',
-  monitor: '/src/assets/images/real_product_monitor_1796805506440.jpg',
-  tv: '/src/assets/images/real_product_monitor_1796805506440.jpg',
-  mobile: '/src/assets/images/real_product_smartphone_1796805507119.jpg',
-  earbuds: '/src/assets/images/real_product_smartphone_1796805507119.jpg',
+  geyser: 'assets/images/real_product_geyser_1796805504915.jpg',
+  'washing-machine': 'assets/images/real_product_washer_1796805503858.jpg',
+  laptop: 'assets/images/real_product_laptop_1796805505450.jpg',
+  ac: 'assets/images/real_product_ac_1796805505629.jpg',
+  monitor: 'assets/images/real_product_monitor_1796805506440.jpg',
+  tv: 'assets/images/real_product_monitor_1796805506440.jpg',
+  mobile: 'assets/images/real_product_smartphone_1796805507119.jpg',
+  earbuds: 'assets/images/real_product_smartphone_1796805507119.jpg',
 };
 
 const RAW_PRODUCTS: Product[] = [
