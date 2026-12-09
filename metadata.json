@@ -1,0 +1,6 @@
+{
+  "name": "Star Tech | Leading Computer, Laptop & Gadget Shop in Bangladesh",
+  "description": "Bangladesh's premier tech and home appliance e-commerce storefront featuring laptops, PC builder, inverter ACs, geysers, washing machines, and nationwide express delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
